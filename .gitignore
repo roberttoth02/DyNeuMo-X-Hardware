@@ -1,0 +1,26 @@
+
+# Previews
+*/__Previews
+*.SchDocPreview
+*.PcbDocPreview
+
+# History files
+*/History
+*.SchDoc.Zip
+*.PcbDoc.Zip
+*.PrjPCB.Zip
+*.OutJob.Zip
+
+# Log files
+*.LOG
+*.htm
+*.html
+*.drc
+*.Txt
+
+# Unimportant generated files
+*/Project\ Outputs
+*/Project\ Logs
+*/Project Outputs for*
+*.PrjPcbStructure
+
