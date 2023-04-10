@@ -1,11 +1,11 @@
 
 # Previews
-*/__Previews
+**/__Previews/*
 *.SchDocPreview
 *.PcbDocPreview
 
 # History files
-*/History
+**/History/*
 *.SchDoc.Zip
 *.PcbDoc.Zip
 *.PrjPCB.Zip
@@ -19,8 +19,8 @@
 *.Txt
 
 # Unimportant generated files
-*/Project\ Outputs
-*/Project\ Logs
-*/Project Outputs for*
-*.PrjPcbStructure
+**/Project\ Outputs/*
+**/Project\ Logs/
+**/Project Outputs for*/*
+**.PrjPcbStructure
 
