@@ -21,7 +21,7 @@ TargetOutputMedium=Folder Structure
 VariantName=[No Variations]
 VariantScope=1
 CurrentConfigurationName=
-TargetPrinter=OneNote for Windows 10
+TargetPrinter=HP Inc. HP Laser MFP 135w
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 OutputMedium1=Print Job
 OutputMedium1_Type=Printer
@@ -114,7 +114,7 @@ ShowComponentParameters2=1
 GlobalBookmarks2=0
 PDFACompliance2=Disabled
 PDFVersion2=Default
-OutputFilePath3=C:\Users\bras4671\Documents\Work\DyNeuMo-X\PCB\SD_adapter\Project Outputs for SD_adapter\
+OutputFilePath3=\\Mac\Work\DyNeuMo-X\PCB\SD_adapter\Project Outputs for SD_adapter\
 ReleaseManaged3=1
 OutputBasePath3=Project Outputs for SD_adapter
 OutputPathMedia3=
@@ -168,7 +168,7 @@ WmvQuality4=80
 [GeneratedFilesSettings]
 RelativeOutputPath2=
 OpenOutputs2=1
-RelativeOutputPath3=C:\Users\bras4671\Documents\Work\DyNeuMo-X\PCB\SD_adapter\Project Outputs for SD_adapter\
+RelativeOutputPath3=\\Mac\Work\DyNeuMo-X\PCB\SD_adapter\Project Outputs for SD_adapter\
 OpenOutputs3=1
 AddToProject3=1
 TimestampFolder3=0

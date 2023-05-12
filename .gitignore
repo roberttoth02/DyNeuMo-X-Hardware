@@ -17,6 +17,7 @@
 *.html
 *.drc
 *.Txt
+*.DS_Store
 
 # Unimportant generated files
 **/Project\ Outputs/*
