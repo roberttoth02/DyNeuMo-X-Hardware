@@ -104,7 +104,67 @@ DocumentPath=Project Outputs for Sense_board\Design Rule Check - Sense_board.htm
 DItemRevisionGUID=
 
 [GeneratedDocument2]
+DocumentPath=Project Outputs for Sense_board\NC Drill\Sense_board.DRR
+DItemRevisionGUID=
+
+[GeneratedDocument3]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.G1
+DItemRevisionGUID=
+
+[GeneratedDocument4]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.G2
+DItemRevisionGUID=
+
+[GeneratedDocument5]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument6]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument7]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument8]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument9]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GM
+DItemRevisionGUID=
+
+[GeneratedDocument10]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument11]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument12]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument13]
+DocumentPath=Project Outputs for Sense_board\Gerber\Sense_board.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument14]
+DocumentPath=Project Outputs for Sense_board\NC Drill\Sense_board.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument15]
+DocumentPath=Project Outputs for Sense_board\NC Drill\Sense_board.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument16]
 DocumentPath=Project Outputs for Free Documents\ExportSTEP\Sense_board.x_t
+DItemRevisionGUID=
+
+[GeneratedDocument17]
+DocumentPath=Project Outputs for Sense_board\ExportSTEP\Sense_board.x_t
 DItemRevisionGUID=
 
 [Configuration1]
