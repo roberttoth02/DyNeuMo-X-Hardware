@@ -134,10 +134,78 @@ GenerateClassCluster=0
 DocumentUniqueId=KWEBHRJK
 
 [GeneratedDocument1]
-DocumentPath=Project Outputs for Free Documents\ExportSTEP\Base_board.x_t
+DocumentPath=Project Outputs for Base_board\NC Drill\Base_board.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument2]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.EXTREP
+DItemRevisionGUID=
+
+[GeneratedDocument3]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.G1
+DItemRevisionGUID=
+
+[GeneratedDocument4]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.G2
+DItemRevisionGUID=
+
+[GeneratedDocument5]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GBL
+DItemRevisionGUID=
+
+[GeneratedDocument6]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GBO
+DItemRevisionGUID=
+
+[GeneratedDocument7]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GBP
+DItemRevisionGUID=
+
+[GeneratedDocument8]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GBS
+DItemRevisionGUID=
+
+[GeneratedDocument9]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GM
+DItemRevisionGUID=
+
+[GeneratedDocument10]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument11]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument12]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument13]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument14]
+DocumentPath=Project Outputs for Base_board\NC Drill\Base_board.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument15]
+DocumentPath=Project Outputs for Base_board\Gerber\Base_board.REP
+DItemRevisionGUID=
+
+[GeneratedDocument16]
+DocumentPath=Project Outputs for Base_board\NC Drill\Base_board.TXT
+DItemRevisionGUID=
+
+[GeneratedDocument17]
+DocumentPath=Project Outputs for Base_board\ExportSTEP\Base_board.x_t
+DItemRevisionGUID=
+
+[GeneratedDocument18]
+DocumentPath=Project Outputs for Free Documents\ExportSTEP\Base_board.x_t
+DItemRevisionGUID=
+
+[GeneratedDocument19]
 DocumentPath=Project Outputs for Base_board\Design Rule Check - Base_board.html
 DItemRevisionGUID=
 
