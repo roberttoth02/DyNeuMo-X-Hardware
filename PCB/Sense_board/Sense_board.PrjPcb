@@ -67,6 +67,23 @@ GenerateClassCluster=0
 DocumentUniqueId=EVPFMKKS
 
 [Document2]
+DocumentPath=Interconnect.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=DTPMLGLO
+
+[Document3]
 DocumentPath=Sense_board.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -83,7 +100,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=PRRPQSPR
 
-[Document3]
+[Document4]
 DocumentPath=Sense_board.OutJob
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -99,6 +116,10 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Sense_board\Design Rule Check - Sense_board.html
+DItemRevisionGUID=
 
 [Configuration1]
 Name=Sources
