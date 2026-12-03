@@ -151,6 +151,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Audio_board\Design Rule Check - Audio_board.html
+DItemRevisionGUID=
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
@@ -537,11 +541,6 @@ OutputName9=Web Review Data
 OutputDocumentPath9=
 OutputVariantName9=
 OutputDefault9=0
-OutputType10=MathWorks
-OutputName10=MathWorks (AutoPCB)
-OutputDocumentPath10=
-OutputVariantName10=
-OutputDefault10=0
 
 [OutputGroup10]
 Name=PostProcess Outputs
@@ -1021,8 +1020,8 @@ UpdateToLatestRevision=1
 PartTypes=0
 ComponentLibIdentifierKind0=Library Name And Type
 ComponentLibraryIdentifier0=DyNeuMo_X_library.IntLib
-ComponentDesignItemID0=SSSS820301
-ComponentSymbolReference0=SSSS820301
+ComponentDesignItemID0=3670108
+ComponentSymbolReference0=3670108
 ComponentUpdate0=1
 ComponentIsDeviceSheet0=0
 FullReplace=1
@@ -1042,18 +1041,14 @@ ParameterName0=Comment
 ParameterUpdate0=1
 ParameterName1=Component Kind
 ParameterUpdate1=1
-ParameterName2=ComponentLink1Description
+ParameterName2=Description
 ParameterUpdate2=1
-ParameterName3=ComponentLink1URL
+ParameterName3=Library Reference
 ParameterUpdate3=1
-ParameterName4=Description
-ParameterUpdate4=1
-ParameterName5=Library Reference
-ParameterUpdate5=1
 ModelTypeGroup0=PCBLIB
 ModelTypeUpdate0=1
 ModelType0=PCBLIB
-ModelName0=SSSS820301
+ModelName0=3670108
 ModelUpdate0=1
 
 [DatabaseUpdateOptions]
